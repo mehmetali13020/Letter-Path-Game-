@@ -1,0 +1,414 @@
+Welcome to Letter Path Game (in Turkish)
+
+Stage 1(of 4) starts...
+Golden letter: i
+
+----------
+----------
+ç++++-----
+----+-----
+----+-----
+----+-----
+----+-----
+----++++++
+---------+
+--------->
+
+Enter the next word:CIRAK
+Enter the next word:ÇIRA
+Enter the next word:ÇIRALI
+Enter the next word:ÇIRAK
+
+----------
+----------
+çırak-----
+----+-----
+----+-----
+----+-----
+----+-----
+----++++++
+---------+
+--------->
+
+Enter the next word:çıralı
+Enter the next word:küllük
+
+----------
+----------
+çırak-----
+----ü-----
+----l-----
+----l-----
+----ü-----
+----k+++++
+---------+
+--------->
+
+Enter the next word:küllük
+Enter the next word:KÜLLÜK
+Enter the next word:elbise
+Enter the next word:kil
+Enter the next word:kirpi
+Enter the next word:kirpikli
+Enter the next word:kirpik
+
+----------
+----------
+çırak-----
+----ü-----
+----l-----
+----l-----
+----ü-----
+----kirpik
+---------+
+--------->
+
+Enter the next word:KİL
+
+----------
+----------
+çırak-----
+----ü-----
+----l-----
+----l-----
+----ü-----
+----kirpik
+---------i
+---------l
+
+Stage 1(of 4) is completed.
+Your stage points: 3
+Your total points: 3
+
+
+Stage 2(of 4) starts...
+Golden letter: r
+
+------>---
+------+---
+------+---
+------++++
+---------+
+ı+++++++++
+----------
+----------
+----------
+----------
+
+Enter the next word:iraklasmak
+Enter the next word:ıraklaşmak
+
+------>---
+------+---
+------+---
+------++++
+---------+
+ıraklaşmak
+----------
+----------
+----------
+----------
+
+Enter the next word:ısı
+Enter the next word:kar
+
+------>---
+------+---
+------+---
+------+++r
+---------a
+ıraklaşmak
+----------
+----------
+----------
+----------
+
+Enter the next word:Rome
+
+------>---
+------+---
+------+---
+------emor
+---------a
+ıraklaşmak
+----------
+----------
+----------
+----------
+
+Enter the next word:ezme
+
+------e---
+------m---
+------z---
+------emor
+---------a
+ıraklaşmak
+----------
+----------
+----------
+----------
+
+Stage 2(of 4) is completed.
+Your stage points: 0
+Your total points: 3
+
+
+Stage 3(of 4) starts...
+Golden letter: a
+
+----------
+k+++++----
+-->--+----
+--+--+++++
+--+++----+
+----+----+
+----+----+
+----+----+
+----+----+
+----++++++
+
+Enter the next word:küllük
+
+----------
+küllük----
+-->--+----
+--+--+++++
+--+++----+
+----+----+
+----+----+
+----+----+
+----+----+
+----++++++
+
+Enter the next word:kar
+
+----------
+küllük----
+-->--a----
+--+--r++++
+--+++----+
+----+----+
+----+----+
+----+----+
+----+----+
+----++++++
+
+Enter the next word:ranza
+
+----------
+küllük----
+-->--a----
+--+--ranza
+--+++----+
+----+----+
+----+----+
+----+----+
+----+----+
+----++++++
+
+Enter the next word:akraba
+Enter the next word:Almanya
+
+----------
+küllük----
+-->--a----
+--+--ranza
+--+++----l
+----+----m
+----+----a
+----+----n
+----+----y
+----+++++a
+
+Enter the next word:akraba
+
+----------
+küllük----
+-->--a----
+--+--ranza
+--+++----l
+----+----m
+----+----a
+----+----n
+----+----y
+----abarka
+
+Enter the next word:akbaba
+
+----------
+küllük----
+-->--a----
+--+--ranza
+--++a----l
+----b----m
+----a----a
+----b----n
+----k----y
+----abarka
+
+Enter the next word:aba
+
+----------
+küllük----
+-->--a----
+--+--ranza
+--aba----l
+----b----m
+----a----a
+----b----n
+----k----y
+----abarka
+
+Enter the next word:ağa
+
+----------
+küllük----
+--a--a----
+--ğ--ranza
+--aba----l
+----b----m
+----a----a
+----b----n
+----k----y
+----abarka
+
+Stage 3(of 4) is completed.
+Your stage points: 11
+Your total points: 14
+
+
+Stage 4(of 4) starts...
+Golden letter: e
+
+----------
+-+++++++--
+-+-----+--
+-+-----+--
+-+--++++>-
+-+--+---+-
+-+--+---+-
+-+--+---+-
+-+--+++++-
+-i--------
+
+Enter the next word:Ingiltere
+Enter the next word:İngiltere
+
+----------
+-e++++++--
+-r-----+--
+-e-----+--
+-t--++++>-
+-l--+---+-
+-i--+---+-
+-g--+---+-
+-n--+++++-
+-i--------
+
+Enter the next word:eklemek
+
+----------
+-eklemek--
+-r-----+--
+-e-----+--
+-t--++++>-
+-l--+---+-
+-i--+---+-
+-g--+---+-
+-n--+++++-
+-i--------
+
+Enter the next word:kene
+
+----------
+-eklemek--
+-r-----e--
+-e-----n--
+-t--+++e>-
+-l--+---+-
+-i--+---+-
+-g--+---+-
+-n--+++++-
+-i--------
+
+Enter the next word:ezme
+
+----------
+-eklemek--
+-r-----e--
+-e-----n--
+-t--emze>-
+-l--+---+-
+-i--+---+-
+-g--+---+-
+-n--+++++-
+-i--------
+
+Enter the next word:eklem
+
+----------
+-eklemek--
+-r-----e--
+-e-----n--
+-t--emze>-
+-l--k---+-
+-i--l---+-
+-g--e---+-
+-n--m++++-
+-i--------
+
+Enter the next word:melek
+
+----------
+-eklemek--
+-r-----e--
+-e-----n--
+-t--emze>-
+-l--k---+-
+-i--l---+-
+-g--e---+-
+-n--melek-
+-i--------
+
+Enter the next word:kelek
+
+----------
+-eklemek--
+-r-----e--
+-e-----n--
+-t--emzek-
+-l--k---e-
+-i--l---l-
+-g--e---e-
+-n--melek-
+-i--------
+
+Stage 4(of 4) is completed.
+Your stage points: 12
+Your total points: 26
+
+Game is over.
+
+Word Usage Statistics
+Word         Usage Count
+----------   -----------
+ezme                   2
+kar                    2
+küllük                 2
+aba                    1
+ağa                    1
+akbaba                 1
+akraba                 1
+almanya                1
+çırak                  1
+eklem                  1
+eklemek                1
+ıraklaşmak             1
+ingiltere              1
+kelek                  1
+kene                   1
+kil                    1
+kirpik                 1
+melek                  1
+ranza                  1
